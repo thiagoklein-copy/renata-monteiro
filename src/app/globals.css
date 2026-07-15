@@ -3,25 +3,46 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-cream: #f7f1e8;
+  --color-beige: #efe6d8;
+  --color-espresso: #3b241d;
+  --color-espresso-soft: #4a3229;
+  --color-terracotta: #c4785a;
+  --color-terracotta-hover: #b4684a;
+  --color-charcoal: #2b221d;
+  --color-muted: #6b5c52;
+  --color-card: #efe6d8;
+  --color-whatsapp: #25d366;
+  --color-sage: #7a8a7a;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--color-charcoal);
+  background: var(--color-cream);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-terracotta) 35%, transparent);
+  color: var(--color-charcoal);
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-content px-5 sm:px-8 lg:px-10;
+  }
+
+  .focus-ring {
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-cream;
   }
 }
