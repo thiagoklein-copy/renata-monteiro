@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, DM_Sans } from "next/font/google";
+import { Fraunces, Inter } from "next/font/google";
 import { FloatingWhatsApp } from "@/components/ui/FloatingWhatsApp";
 import "./globals.css";
 
@@ -10,56 +10,57 @@ const fraunces = Fraunces({
   style: ["normal", "italic"],
 });
 
-const dmSans = DM_Sans({
+const inter = Inter({
   subsets: ["latin"],
   variable: "--font-sans",
   display: "swap",
 });
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://renatamonteiropsicologa.com.br";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://psicologapatriciavale.com.br";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default:
-      "Renata Monteiro | Psicóloga em Novo Hamburgo — Terapia TCC presencial e online",
-    template: "%s | Renata Monteiro Psicóloga",
+      "Patrícia Vale | Psicóloga em Canoas — Terapia TCC presencial e online",
+    template: "%s | Patrícia Vale Psicóloga",
   },
   description:
-    "Psicóloga clínica em Novo Hamburgo com abordagem Cognitivo-Comportamental (TCC). Atendimento humanizado para adolescentes e adultos, presencial e online. Um lugar seguro para você existir.",
+    "Psicóloga clínica em Canoas com abordagem Cognitivo-Comportamental (TCC). Atendimento acolhedor para adolescentes, adultos e idosos, presencial e online. Um espaço seguro para você ser ouvido.",
   keywords: [
-    "Psicóloga em Novo Hamburgo",
-    "Renata Monteiro",
+    "Psicóloga em Canoas",
+    "Patrícia Vale",
     "Terapia TCC",
     "Psicóloga clínica",
     "Atendimento psicológico online",
     "Terapia cognitivo-comportamental",
+    "Psicologia Jurídica",
   ],
-  authors: [{ name: "Renata Monteiro" }],
+  authors: [{ name: "Patrícia Vale" }],
   openGraph: {
     type: "website",
     locale: "pt_BR",
     url: siteUrl,
-    siteName: "Renata Monteiro Psicóloga",
+    siteName: "Patrícia Vale Psicóloga",
     title:
-      "Renata Monteiro | Psicóloga em Novo Hamburgo — Atendimento humanizado",
+      "Patrícia Vale | Psicóloga em Canoas — Atendimento acolhedor e responsável",
     description:
-      "Atendimento psicológico presencial em Novo Hamburgo e online para todo o Brasil. TCC com acolhimento, leveza e técnica.",
+      "Atendimento psicológico presencial em Canoas e online para todo o Brasil. TCC com acolhimento, ética e responsabilidade.",
     images: [
       {
         url: "/images/hero-portrait.jpg",
         width: 1200,
         height: 630,
-        alt: "Renata Monteiro — Psicóloga Clínica",
+        alt: "Patrícia Vale — Psicóloga Clínica",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Renata Monteiro | Psicóloga em Novo Hamburgo",
+    title: "Patrícia Vale | Psicóloga em Canoas",
     description:
-      "Um lugar seguro para você existir. Terapia TCC presencial e online.",
+      "Um espaço seguro para você ser ouvido. Terapia TCC presencial e online.",
   },
   robots: {
     index: true,
@@ -73,21 +74,26 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Psychologist",
-  name: "Renata Monteiro",
+  name: "Patrícia Vale",
   description:
-    "Psicóloga clínica em Novo Hamburgo com abordagem Cognitivo-Comportamental (TCC). Atendimento presencial e online.",
+    "Psicóloga clínica em Canoas com abordagem Cognitivo-Comportamental (TCC). Atendimento presencial e online para adolescentes, adultos e idosos.",
   url: siteUrl,
-  telephone: "+5551993883843",
+  telephone: "+5551996403428",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "R. Tupi, 1303 - Centro",
-    addressLocality: "Novo Hamburgo",
+    streetAddress: "Av. Getúlio Vargas, 4831 - Centro",
+    addressLocality: "Canoas",
     addressRegion: "RS",
-    postalCode: "93320-050",
+    postalCode: "92020-333",
     addressCountry: "BR",
   },
-  sameAs: ["https://instagram.com/renatamonteiropsicologa"],
-  areaServed: ["Novo Hamburgo", "Canoas", "Brasil"],
+  sameAs: ["https://instagram.com/psi_patriciavale"],
+  areaServed: ["Canoas", "Brasil"],
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: "5.0",
+    reviewCount: "28",
+  },
 };
 
 export default function RootLayout({
@@ -96,7 +102,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR" className={`${fraunces.variable} ${dmSans.variable}`}>
+    <html lang="pt-BR" className={`${fraunces.variable} ${inter.variable}`}>
       <body className="min-h-screen bg-cream font-sans text-charcoal antialiased">
         <script
           type="application/ld+json"

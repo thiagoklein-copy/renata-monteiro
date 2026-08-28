@@ -23,14 +23,14 @@ export function SectionHeading({
     <div className={`max-w-2xl ${alignClass} ${className}`}>
       <p
         className={`mb-3 text-xs font-medium uppercase tracking-[0.18em] ${
-          light ? "text-[#D4A080]" : "text-[#C4785A]"
+          light ? "text-[#D4A080]" : "text-terracotta"
         }`}
       >
         {label}
       </p>
       <h2
         className={`font-serif text-3xl leading-tight tracking-[-0.02em] sm:text-4xl lg:text-[2.75rem] ${
-          light ? "text-[#F7F1E8]" : "text-[#2B221D]"
+          light ? "text-cream" : "text-charcoal"
         }`}
       >
         {title}
@@ -38,7 +38,7 @@ export function SectionHeading({
       {description ? (
         <p
           className={`mt-4 text-base leading-relaxed sm:text-lg ${
-            light ? "text-[#F7F1E8]/75" : "text-[#6B5C52]"
+            light ? "text-cream/75" : "text-muted"
           }`}
         >
           {description}
@@ -50,7 +50,7 @@ export function SectionHeading({
 
 export function ItalicAccent({ children }: { children: ReactNode }) {
   return (
-    <em className="italic font-normal text-[#C4785A]">{children}</em>
+    <em className="italic font-normal text-terracotta">{children}</em>
   );
 }
 

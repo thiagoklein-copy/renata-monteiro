@@ -4,15 +4,15 @@ type Variant = "primary" | "accent" | "ghost" | "light" | "whatsapp";
 
 const variants: Record<Variant, string> = {
   primary:
-    "bg-[#3B241D] text-[#F7F1E8] hover:bg-[#4A3229] border border-transparent",
+    "bg-espresso text-cream hover:bg-espresso-soft border border-transparent",
   accent:
-    "bg-[#C4785A] text-[#F7F1E8] hover:bg-[#B4684A] border border-transparent",
+    "bg-terracotta text-cream hover:bg-terracotta-hover border border-transparent",
   ghost:
-    "bg-transparent text-[#2B221D] border border-[#C4785A]/40 hover:border-[#C4785A] hover:bg-[#C4785A]/10",
+    "bg-transparent text-charcoal border border-terracotta/40 hover:border-terracotta hover:bg-terracotta/10",
   light:
-    "bg-[#F7F1E8] text-[#3B241D] hover:bg-[#EFE6D8] border border-transparent",
+    "bg-cream text-espresso hover:bg-beige border border-transparent",
   whatsapp:
-    "bg-[#25D366] text-white hover:brightness-95 border border-transparent",
+    "bg-whatsapp text-white hover:brightness-95 border border-transparent",
 };
 
 type CommonProps = {

@@ -3,6 +3,7 @@
 import { FaWhatsapp } from "react-icons/fa";
 import { Button } from "@/components/ui/Button";
 import { PlaceholderImage } from "@/components/ui/PlaceholderImage";
+import { GOOGLE_RATING, GOOGLE_REVIEWS_COUNT } from "@/lib/constants";
 import { whatsappLink } from "@/lib/whatsapp";
 
 export function Hero() {
@@ -21,20 +22,25 @@ export function Hero() {
 
       <div className="container-page grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
         <div>
-          <h1 className="font-serif text-4xl leading-[1.1] tracking-[-0.02em] text-[#2B221D] sm:text-5xl lg:text-[3.5rem]">
-            Um lugar seguro para você{" "}
-            <em className="italic font-normal text-[#C4785A]">existir</em>.
-          </h1>
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-[#6B5C52] sm:text-lg">
-            Atendimento psicológico humanizado para adolescentes e adultos, com
-            abordagem Cognitivo-Comportamental (TCC). Presencial em Novo
-            Hamburgo ou online, onde você estiver.
+          <p className="mb-4 text-xs font-medium uppercase tracking-[0.18em] text-terracotta">
+            Psicóloga Clínica · TCC
           </p>
 
-          <div className="mt-8">
+          <h1 className="font-serif text-4xl leading-[1.1] tracking-[-0.02em] text-charcoal sm:text-5xl lg:text-[3.5rem]">
+            Um espaço seguro para você{" "}
+            <em className="italic font-normal text-terracotta">ser ouvido</em>.
+          </h1>
+
+          <p className="mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
+            Atendimento psicológico presencial e online para adolescentes,
+            adultos e idosos, com abordagem Cognitivo-Comportamental (TCC),
+            ética, acolhimento e responsabilidade.
+          </p>
+
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
             <Button
               href={whatsappLink(
-                "Oi Renata! Gostaria de agendar uma consulta."
+                "Oi Patrícia! Gostaria de agendar uma consulta."
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -44,16 +50,23 @@ export function Hero() {
               <FaWhatsapp className="h-5 w-5" aria-hidden />
               Agende sua consulta pelo WhatsApp
             </Button>
+            <Button href="#sobre" variant="ghost" className="px-7 py-3.5">
+              Conheça meu trabalho
+            </Button>
           </div>
 
-          <ul className="mt-8 flex flex-col gap-3 text-sm text-[#6B5C52] sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6 sm:gap-y-2">
+          <ul className="mt-8 flex flex-col gap-3 text-sm text-muted sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6 sm:gap-y-2">
             <li className="flex items-center gap-2">
-              <span className="h-2 w-2 rounded-full bg-[#C4785A]" aria-hidden />
-              +9 anos de experiência clínica
+              <span className="h-2 w-2 rounded-full bg-terracotta" aria-hidden />
+              {GOOGLE_RATING} · {GOOGLE_REVIEWS_COUNT} avaliações no Google
             </li>
             <li className="flex items-center gap-2">
-              <span className="h-2 w-2 rounded-full bg-[#C4785A]" aria-hidden />
+              <span className="h-2 w-2 rounded-full bg-terracotta" aria-hidden />
               Atendimento presencial e online
+            </li>
+            <li className="flex items-center gap-2">
+              <span className="h-2 w-2 rounded-full bg-terracotta" aria-hidden />
+              Canoas, RS
             </li>
           </ul>
         </div>
@@ -61,7 +74,7 @@ export function Hero() {
         <div className="relative mx-auto w-full max-w-md lg:max-w-none">
           <PlaceholderImage
             src="/images/hero-portrait.jpg"
-            alt="Retrato da psicóloga Renata Monteiro em tons neutros e acolhedores"
+            alt="Retrato da psicóloga Patrícia Vale em tons neutros e acolhedores"
             fill
             priority
             sizes="(max-width: 1024px) 90vw, 480px"

@@ -1,10 +1,10 @@
 "use client";
 
 import {
-  FaChalkboardTeacher,
+  FaBalanceScale,
   FaComments,
+  FaHandHoldingHeart,
   FaUserFriends,
-  FaUserGraduate,
 } from "react-icons/fa";
 import { Button } from "@/components/ui/Button";
 import { MotionSection } from "@/components/ui/MotionSection";
@@ -18,8 +18,8 @@ import { serviceWhatsAppLink } from "@/lib/whatsapp";
 const ICONS = {
   adult: FaComments,
   teen: FaUserFriends,
-  supervision: FaUserGraduate,
-  groups: FaChalkboardTeacher,
+  legal: FaBalanceScale,
+  oncology: FaHandHoldingHeart,
 } as const;
 
 export function Services() {
@@ -43,9 +43,9 @@ export function Services() {
             return (
               <article
                 key={service.id}
-                className="flex h-full flex-col rounded-soft border border-[#C4785A]/20 bg-card p-7 transition-transform duration-300 hover:-translate-y-0.5 hover:border-[#C4785A]/45"
+                className="flex h-full flex-col rounded-soft border border-terracotta/20 bg-card p-7 transition-transform duration-300 hover:-translate-y-0.5 hover:border-terracotta/45"
               >
-                <div className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#C4785A] text-[#F7F1E8]">
+                <div className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-terracotta text-cream">
                   <Icon className="h-5 w-5" aria-hidden />
                 </div>
                 <h3 className="font-serif text-xl text-charcoal sm:text-2xl">

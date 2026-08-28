@@ -1,5 +1,6 @@
 "use client";
 
+import { FaWhatsapp } from "react-icons/fa";
 import { Accordion } from "@/components/ui/Accordion";
 import { Button } from "@/components/ui/Button";
 import { MotionSection } from "@/components/ui/MotionSection";
@@ -9,7 +10,6 @@ import {
 } from "@/components/ui/SectionHeading";
 import { FAQ_ITEMS } from "@/lib/constants";
 import { whatsappLink } from "@/lib/whatsapp";
-import { FaWhatsapp } from "react-icons/fa";
 
 export function FAQ() {
   return (
@@ -27,7 +27,7 @@ export function FAQ() {
           />
           <Button
             href={whatsappLink(
-              "Oi Renata! Tenho uma dúvida sobre o atendimento."
+              "Oi Patrícia! Tenho uma dúvida sobre o atendimento."
             )}
             target="_blank"
             rel="noopener noreferrer"

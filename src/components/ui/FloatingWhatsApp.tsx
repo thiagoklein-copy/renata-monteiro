@@ -23,7 +23,7 @@ export function FloatingWhatsApp() {
   }, []);
 
   const href = whatsappLink(
-    "Oi Renata! Gostaria de agendar uma consulta."
+    "Oi Patrícia! Gostaria de agendar uma consulta."
   );
 
   return (
@@ -31,7 +31,7 @@ export function FloatingWhatsApp() {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Abrir conversa no WhatsApp com Renata Monteiro"
+      aria-label="Abrir conversa no WhatsApp com Patrícia Vale"
       className={`fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-whatsapp text-white shadow-soft transition-opacity focus-ring sm:bottom-7 sm:right-7 ${
         hidden ? "pointer-events-none opacity-0" : "opacity-100"
       }`}

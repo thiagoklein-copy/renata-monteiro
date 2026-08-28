@@ -7,7 +7,7 @@ export function whatsappLink(message?: string): string {
 
 export function serviceWhatsAppLink(serviceName: string): string {
   return whatsappLink(
-    `Oi Renata! Quero saber mais sobre ${serviceName}`
+    `Oi Patrícia! Quero saber mais sobre ${serviceName}`
   );
 }
 
@@ -17,7 +17,7 @@ export function contactFormWhatsAppLink(data: {
   objetivo: string;
 }): string {
   const message = [
-    "Oi Renata! Vim pelo site e gostaria de conversar.",
+    "Oi Patrícia! Vim pelo site e gostaria de conversar.",
     "",
     `Nome: ${data.nome}`,
     `Telefone/WhatsApp: ${data.telefone}`,

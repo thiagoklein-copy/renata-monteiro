@@ -30,14 +30,14 @@ export function Header() {
     <header
       className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
         solid
-          ? "border-b border-charcoal/10 bg-[#F7F1E8]/95 shadow-sm backdrop-blur-md"
+          ? "border-b border-charcoal/10 bg-cream/95 shadow-sm backdrop-blur-md"
           : "border-b border-transparent bg-transparent"
       }`}
     >
       <div className="container-page flex h-[4.25rem] items-center justify-between gap-4 lg:h-[4.75rem]">
         <a href="#topo" className="focus-ring group rounded-lg">
           <span className="block font-serif text-xl leading-none tracking-tight text-charcoal sm:text-2xl">
-            Renata Monteiro
+            Patrícia Vale
           </span>
           <span className="mt-0.5 block text-[0.7rem] uppercase tracking-[0.14em] text-muted">
             psicóloga clínica
@@ -61,7 +61,7 @@ export function Header() {
 
         <div className="flex items-center gap-3">
           <Button
-            href={whatsappLink("Oi Renata! Gostaria de agendar uma consulta.")}
+            href={whatsappLink("Oi Patrícia! Gostaria de agendar uma consulta.")}
             target="_blank"
             rel="noopener noreferrer"
             variant="accent"
@@ -104,7 +104,7 @@ export function Header() {
             </a>
           ))}
           <Button
-            href={whatsappLink("Oi Renata! Gostaria de agendar uma consulta.")}
+            href={whatsappLink("Oi Patrícia! Gostaria de agendar uma consulta.")}
             target="_blank"
             rel="noopener noreferrer"
             variant="accent"

@@ -1,6 +1,6 @@
-# Site Renata Monteiro
+# Site Patrícia Vale
 
-Site institucional one-page da psicóloga clínica Renata Monteiro — Next.js 14 (App Router), TypeScript, Tailwind CSS e Framer Motion.
+Site institucional one-page da psicóloga clínica Patrícia Vale — Next.js 14 (App Router), TypeScript, Tailwind CSS e Framer Motion.
 
 ## Desenvolvimento
 
